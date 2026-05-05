@@ -1,8 +1,10 @@
-FAQ for the app including flavors and Admin and End-users sections
+FAQ for the CES flavor for community Admins
 
 [How to add a new user](#How to add a new user)
 
-<a name="How to add a new user"></a># How to add a new user
+<a name="How to add a new user"></a>
+
+# How to add a new user
 
 ## Process Overview
 
