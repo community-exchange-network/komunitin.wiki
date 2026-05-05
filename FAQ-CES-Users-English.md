@@ -3,6 +3,7 @@ FAQ for CES flavor for end users in English
 [How to Update the Date of Expired "Need"/"Offer" and Re-Post with the New Date](#how-to-update-the-date-of-expired-needoffer-and-re-post-with-the-new-date).
 
 ## How to Update the Date of Expired "Need"/"Offer" and Re-Post with the New Date
+(this procedure is not yet confirmed)
 
 ### Overview
 
