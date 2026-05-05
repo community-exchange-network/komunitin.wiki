@@ -1,6 +1,6 @@
 FAQ for the CES flavor for community Admins
 
-Link to the sample section: [Link Text](#How-to-add-a-new-user).
+[How to add a new user](#How-to-add-a-new-user).
 
 <a name="How to add a new user"></a>
 
