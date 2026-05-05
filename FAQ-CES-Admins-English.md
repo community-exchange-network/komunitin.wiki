@@ -1,4 +1,4 @@
-FAQ for the CES flavor for community Admins
+FAQ for the CES flavor for community Admins in English
 
 [How to add a new user](#How-to-add-a-new-user).
 
