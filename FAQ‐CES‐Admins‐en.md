@@ -6,7 +6,7 @@ FAQ for the CES flavor for community Admins
 
 <a name="How to add a new user"></a>
 
-# How to add a new user (confirmed by @cesbg1)
+# How to add a new user (confirmed by @community-exchange-network/cesbg1)
 
 ## Process Overview
 
