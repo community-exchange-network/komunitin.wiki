@@ -5,7 +5,9 @@ FAQ for the CES flavor for community Admins
 [How to Enable Inter-Trading Between Exchanges](#how-to-enable-inter-trading-between-exchanges).
 
 
-# How to add a new user (confirmed by [@cesbg1](https://github.com/cesbg1))
+# How to add a new user
+
+(this procedure is confirmed by [@cesbg1](https://github.com/cesbg1))
 
 ## Process Overview
 
@@ -63,7 +65,9 @@ The user:
 
 
 ***
-# How to Enable Inter-Trading Between Exchanges (not yet confirmed)
+# How to Enable Inter-Trading Between Exchanges
+
+(this procedure is not yet confirmed)
 
 ## Overview
 
