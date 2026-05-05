@@ -58,4 +58,221 @@ The user:
 - **No direct creation**: Admins don't create users—they approve signup requests
 - **Automatic account creation**: When a user is activated, their account is automatically created in the accounting system
 - **Admin notifications**: When a user requests to join, admins receive email notifications with a link to the accounts management page
-- **TERMS OF USE**: All users must accept the community's terms of use during signup, if it's configured via community settings by the comunity admin.
+- **TERMS OF USE**: All users must accept the community's terms of use during signup, if it's configured via community settings by the community admin.
+
+
+***
+# How to Enable Inter-Trading Between Exchanges
+
+## Overview
+
+Komunitin enables trading between separate community currency exchanges through a mechanism called **trustlines**. This guide explains how to establish trustlines so your community can engage in inter-trading with other communities.
+
+## Key Concepts
+
+### What is a Trustline?
+
+A trustline is a trust relationship established between two different community currencies, allowing their members to trade with each other. When your community establishes a trustline with another community:
+
+- **You specify a limit**: This is the maximum amount (in your local currency value) that the external community can owe to your community
+- **Trade becomes possible**: Members of the other community can send transfers to your members
+- **Directional relationship**: Creating a trustline from A→B does not automatically allow B→A trading; both communities may need to establish reciprocal trustlines
+
+### How External Transfers Work
+
+External transfers work through an exchange rate mechanism:
+
+1. Each community sets a fixed exchange rate for their currency against a global unit called **HOUR** (representing an average hour of labor)
+2. When a transfer crosses community boundaries, both currencies are automatically converted using their respective HOUR rates
+3. The **Stellar blockchain** handles the exchange, ensuring secure, transparent transactions
+4. Multiple hops are possible: If communities A and C don't directly trust each other but both trust B, transfers can flow A→B→C
+
+---
+
+## Setup Instructions: Komunitin Flavor
+
+### Step 1: Access Currency Settings
+
+1. Log in to your Komunitin instance as a **currency administrator**
+2. Navigate to **Settings** → **Currency** (or Admin panel → Your Currency)
+3. Look for the **"External Transfers"** section
+
+### Step 2: Enable External Transfers
+
+Before creating trustlines, ensure external transfers are enabled:
+
+1. Find the setting **"Enable external transfers"** (or similar)
+   - Set to **ON** to allow external trading
+2. Configure these options based on your community's preferences:
+   - **Allow external sending**: Enable so your members can send to users in other communities
+   - **Allow external receiving**: Enable so your members can receive from users in other communities  
+   - **Accept external transfers automatically**: Set based on whether you want manual approval for each transfer
+
+### Step 3: Set External Trader Limits
+
+Configure overall trade balance limits:
+
+- **External credit limit** (or "Surplus commercial limit"): Maximum amount other communities combined can owe to your community
+- **External maximum balance** (or "Deficit commercial limit"): Maximum amount your community can owe to other communities combined
+
+These limits act as safeguards alongside individual trustline limits.
+
+### Step 4: Define the Exchange Rate
+
+1. Set your currency's **HOUR rate** (exchange rate vs. the global HOUR unit)
+   - This is expressed as a ratio (e.g., 1/2 means your currency is worth 0.5 HOUR)
+   - Administrators can adjust this anytime if economic conditions change
+
+### Step 5: Create Trustlines
+
+1. In the **Trustlines** section, click **"Add Trustline"** or **"Create Trustline"**
+2. Search for and select the external currency you wish to trust
+3. Set the **trustline limit**: This is the maximum amount (in your local currency value) that the other community can owe you
+   - Example: If you set 10,000 COIN, the other community can accumulate up to 10,000 COIN worth of debt to your community before trade is blocked
+4. Click **"Save"** or **"Create"**
+
+### Step 6: Verify Configuration
+
+1. Check your **Trustlines list** to confirm the trustline is active
+2. Confirm with administrators of the other community that they have created a reciprocal trustline (if both-way trading is desired)
+3. Test with a small transfer to ensure everything is working
+
+### Step 7: Monitor and Adjust
+
+- **Review trading balance**: Regularly check the balance of trade with each community
+- **Adjust limits if needed**: Edit existing trustlines to increase/decrease limits as your relationship evolves
+- **Modify exchange rate**: Update your HOUR rate if your currency's value changes significantly
+
+---
+
+## Setup Instructions: CES Flavor
+
+### Step 1: Access Currency Administration
+
+1. Log in to your CES instance as a **currency administrator**
+2. Navigate to **Administration** → **Currency Settings** (or the admin dashboard)
+3. Look for the **"Inter-Trading Configuration"** or **"External Transfers"** section
+
+### Step 2: Enable Inter-Trading Protocol
+
+1. Locate **"Enable external transfers"** or **"Enable inter-trading"**
+   - Toggle this **ON**
+2. Configure inter-trading options:
+   - **Allow external sending**: Enable if your members should be able to send to other communities
+   - **Allow external receiving**: Enable if your members should receive from other communities
+   - **Auto-accept external transfers**: Choose whether manual approval is required
+
+### Step 3: Configure Trading Limits
+
+Set up protective limits for your community's trading:
+
+- **Total external credit limit** (or "Maximum surplus"): Cap on how much other communities can owe you in total
+- **Total external maximum balance** (or "Maximum deficit"): Cap on how much your community can owe all others combined
+
+These work together with individual trustline limits to manage risk.
+
+### Step 4: Establish Your Exchange Rate
+
+1. In the currency settings, locate the **exchange rate** or **HOUR value** field
+2. Enter your currency's rate as a ratio (e.g., 2/1 if your currency is worth 2 HOURs)
+   - This determines how your currency converts when trading with other communities
+3. Save the changes
+
+### Step 5: Add Trustlines
+
+1. Navigate to the **"Trustlines"** or **"Trading Agreements"** section
+2. Click **"Add"** or **"New Trustline"**
+3. Search for or select the external community's currency
+4. Enter the **trustline limit** (maximum amount that community can owe you)
+   - Set a realistic limit based on expected trading volume
+5. Save the trustline
+
+### Step 6: Confirm Setup
+
+1. Review your active trustlines in the list
+2. Reach out to the other community's administrator to confirm they have (or will create) a reciprocal trustline
+3. Consider doing a test transaction with a small amount
+
+### Step 7: Ongoing Management
+
+- **Monitor balances**: Check the current balance with each trading partner regularly
+- **Rebalance if needed**: Coordinate with partner communities if balances get close to limits
+- **Update rates**: Adjust your HOUR exchange rate if market conditions warrant
+- **Edit trustlines**: Modify limits or disable trustlines as your trading relationship evolves
+
+---
+
+## Common Configuration Scenarios
+
+### Scenario 1: Conservative Start
+If you're new to inter-trading:
+- Start with small trustline limits (e.g., 5,000 units)
+- Require manual approval for external transfers initially
+- Monitor carefully for 1-2 weeks
+- Gradually increase limits as confidence grows
+
+### Scenario 2: Active Trading Network
+If your community wants robust inter-trading:
+- Enable both sending and receiving
+- Set auto-accept for external transfers
+- Use moderate trustline limits with multiple partner communities
+- Review rates quarterly to ensure fair exchange
+
+### Scenario 3: Selective Trading
+If you only want to trade with a few trusted partners:
+- Only create trustlines with known, vetted communities
+- Require manual approval for all external transfers
+- Set conservative limits
+- Maintain close communication with trading partners
+
+---
+
+## Troubleshooting
+
+### **"I created a trustline, but transfers still fail"**
+- Verify the other community also created a trustline back to you (if both-way trading is needed)
+- Check if your external transfer limits have been reached
+- Ensure the member account has "Allow external payments" enabled in their personal settings
+
+### **"Exchange rates seem unfair"**
+- Verify both communities have appropriate HOUR rates set
+- Compare the rates: if your currency's rate is too high, you'll owe too little for imports
+- Coordinate with the other community to adjust rates if needed
+
+### **"Transfers are taking a long time"**
+- External transfers may take a few extra seconds due to blockchain processing
+- This is normal—the system is secure by design
+
+### **"Can't find other communities to trust"**
+- Contact the Komunitin/CES network administrators for a list of active communities
+- Reach out directly to communities you wish to trade with to propose a trading agreement
+- Consider starting with communities in your geographic region
+
+---
+
+## Key Settings Reference
+
+| Setting | Purpose | Default |
+|---------|---------|---------|
+| **Enable external transfers** | Allow inter-trading at all | OFF |
+| **Allow external sending** | Let your members send out | ON (if enabled) |
+| **Allow external receiving** | Let your members receive | ON (if enabled) |
+| **Auto-accept external transfers** | Auto-approve transactions | OFF |
+| **External credit limit** | Total amount others owe you | Based on currency settings |
+| **External maximum balance** | Total you can owe others | Based on currency settings |
+| **Trustline limit** | Max debt per trading partner | Set per trustline |
+| **Exchange rate (HOUR)** | Currency value vs. HOUR | Must be set |
+
+---
+
+## Next Steps
+
+After enabling inter-trading:
+
+1. **Communicate**: Announce inter-trading availability to your members
+2. **Educate**: Share information about external transfers with your community
+3. **Network**: Establish trustlines with other communities in your network
+4. **Monitor**: Track external trading volume and community feedback
+5. **Iterate**: Adjust settings based on real-world experience
+
+For more technical details, see the [Komunitin Documentation](https://docs.komunitin.org).
