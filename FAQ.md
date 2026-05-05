@@ -1,1 +1,0 @@
-FAQ for the app including flavors and Admin and End-users sections
