@@ -1,6 +1,6 @@
 FAQ for CES flavor for end users in English
 
-[How to Update the Date of Expired "Need"/"Offer" and Re-Post with the New Date](#How-to-add-a-new-user).
+[How to Update the Date of Expired "Need"/"Offer" and Re-Post with the New Date](#how-to-update-the-date-of-expired-need/offer-and-re-post-with-the-new-date).
 
 ## How to Update the Date of Expired "Need"/"Offer" and Re-Post with the New Date
 
