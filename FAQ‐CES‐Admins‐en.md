@@ -1,7 +1,8 @@
 FAQ for the CES flavor for community Admins
 
 [How to add a new user](#How-to-add-a-new-user).
-[How to Enable Inter-Trading Between Exchanges](#how-to-enable-inter-trading-between-exchanges)
+
+[How to Enable Inter-Trading Between Exchanges](#how-to-enable-inter-trading-between-exchanges).
 
 <a name="How to add a new user"></a>
 
