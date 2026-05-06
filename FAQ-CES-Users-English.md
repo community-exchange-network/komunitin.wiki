@@ -3,6 +3,8 @@ FAQ for CES flavor for end users in English
 
 [How to add a new user](#How-to-add-a-new-user).
 
+[Creating an offer](#creating-an-offer)
+
 [How to Update the Date of Expired "Need"/"Offer" and Re-Post with the New Date](#how-to-update-the-date-of-expired-wantoffer-and-re-post-with-the-new-date).
 
 
@@ -69,6 +71,8 @@ The user:
 
 
 # Creating an Offer
+
+(this procedure is confirmed by [@cesbg1](https://github.com/cesbg1))
 
 **Every member can publish offers** in the Komunitin app. An offer is a post that includes:
 
