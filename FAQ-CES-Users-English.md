@@ -3,7 +3,7 @@ FAQ for CES flavor for end users in English
 
 [How to add a new user](#How-to-add-a-new-user).
 
-[How to Update the Date of Expired "Need"/"Offer" and Re-Post with the New Date](#how-to-update-the-date-of-expired-needoffer-and-re-post-with-the-new-date).
+[How to Update the Date of Expired "Need"/"Offer" and Re-Post with the New Date](#how-to-update-the-date-of-expired-wantoffer-and-re-post-with-the-new-date).
 
 
 # How to add a new user
@@ -67,12 +67,12 @@ The user:
 
 ***
 
-# How to Update the Date of Expired "Need"/"Offer" and Re-Post with the New Date
+# How to Update the Date of Expired "Want"/"Offer" and Re-Post with the New Date
 (this procedure is not yet confirmed)
 
 ## Overview
 
-When you publish an offer or need, you set an expiration date for it. Once that date passes, your post automatically expires and becomes hidden from other members. However, you can easily update the expiration date and make it visible again to your community.
+When you publish an offer or want, you set an expiration date for it. Once that date passes, your post automatically expires and becomes hidden from other members. However, you can easily update the expiration date and make it visible again to your community.
 
 ---
 
@@ -142,6 +142,6 @@ When your posts are about to expire, you'll receive notifications with:
 
 **Related Topics:**
 - How to create an offer
-- How to create a need (Komunitin) / want (CES)
+- How to create a want
 - Understanding post visibility
 - Notification settings
