@@ -67,6 +67,87 @@ The user:
 
 ***
 
+
+# Creating an Offer
+
+**Every member can publish offers** in the Komunitin app. An offer is a post that includes:
+
+- **Multiple pictures** to showcase what you're offering
+- **Title** - what you're offering
+- **Description** - details about your offer
+- **Value in community currency** - you can specify a price or leave it as "request quote"
+- **Category** - offers belong to categories like "Food", "Healthcare", "Professional services", "Construction", etc. (categories vary by community)
+
+## Key Points:
+
+- **Duration**: Offers typically last for months or years (unlike needs which expire in a few days)
+- **Location**: You can include location information with your offer
+- **Community Context**: All offers belong to a single community and its associated currency
+
+## Why Create an Offer:
+
+According to the app's alert system, users are encouraged to create offers in these situations:
+1. If you have a **negative balance** and no active offers
+2. If you want to contribute to the community marketplace
+
+The newsletter feature also highlights that creating offers is promoted to members as a "Call to Action" to drive community content creation through a "Publish a new offer" link.
+
+## Step-by-Step UI Flow
+
+### Step 1: Navigate to Create Offer
+- From the offers list page, click a **"Create Offer"** floating action button (blue button with "add" icon)
+- This takes you to the URL: `/groups/{code}/offers/new`
+
+### Step 2: Fill in the Offer Form
+The form requires the following fields (shown in order):
+
+1. **Upload Images** (optional but encouraged)
+   - The form allows uploading multiple pictures
+   - Hint text: "Upload offer images hint"
+
+2. **Category** (required)
+   - Dropdown selection from community categories
+   - Categories include types like "Games", "Food", "Healthcare", etc.
+
+3. **Title** (required)
+   - Text input with lightbulb icon
+   - Validation: Must be provided
+
+4. **Description** (required)
+   - Text area with notes icon
+   - Minimum 10 characters required
+   - Auto-grows with content
+
+5. **Price** (required)
+   - Text input field
+   - Displays the community currency symbol next to it
+
+6. **Expiration Date** (required)
+   - Date picker field
+   - Defaults to one year from the current date
+
+7. **Published Toggle** (only on edit, not on create)
+   - Toggle between "published" and "hidden" states
+
+### Step 3: Preview
+- Click the **"Preview"** button (bottom of form)
+- This navigates to the preview page: `/groups/{code}/offers/{offerCode}/preview`
+- You see your offer as it will appear to others
+
+### Step 4: Publish
+- On the preview page, click the **"Publish Offer"** floating button (blue button with "publish" icon)
+- This sets the offer state to "published"
+- Shows a confirmation notification: "Offer published"
+- Redirects to your member profile page showing your offers
+
+## Key UI Components Used
+- **Quasar Framework**: The app uses Quasar UI components (QForm, QInput, QSelect, etc.)
+- **Validation**: Form validates all required fields before submission
+- **Responsive Layout**: Form centered and responsive (mobile to desktop)
+- **Icons**: Visual indicators (lightbulb for title, notes for description)
+
+***
+
 # How to Update the Date of Expired "Want"/"Offer" and Re-Post with the New Date
 (this procedure is not yet confirmed)
 
