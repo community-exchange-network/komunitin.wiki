@@ -95,18 +95,16 @@ The newsletter feature also highlights that creating offers is promoted to membe
 ## Step-by-Step UI Flow
 
 ### Step 1: Navigate to Create Offer
-- From the offers list page, click a **"Create Offer"** floating action button (blue button with "add" icon)
-- This takes you to the URL: `/groups/{code}/offers/new`
+- From the offers list page, click a **"Create Offer"** floating action button (blue button with "+" icon)
 
 ### Step 2: Fill in the Offer Form
 The form requires the following fields (shown in order):
 
 1. **Upload Images** (optional but encouraged)
    - The form allows uploading multiple pictures
-   - Hint text: "Upload offer images hint"
 
 2. **Category** (required)
-   - Dropdown selection from community categories
+   - Drop-down selection from community categories
    - Categories include types like "Games", "Food", "Healthcare", etc.
 
 3. **Title** (required)
@@ -126,25 +124,15 @@ The form requires the following fields (shown in order):
    - Date picker field
    - Defaults to one year from the current date
 
-7. **Published Toggle** (only on edit, not on create)
-   - Toggle between "published" and "hidden" states
-
 ### Step 3: Preview
 - Click the **"Preview"** button (bottom of form)
-- This navigates to the preview page: `/groups/{code}/offers/{offerCode}/preview`
 - You see your offer as it will appear to others
 
 ### Step 4: Publish
-- On the preview page, click the **"Publish Offer"** floating button (blue button with "publish" icon)
+- On the preview page, click the **"Publish Offer"** floating button (blue button with "upload" icon)
 - This sets the offer state to "published"
-- Shows a confirmation notification: "Offer published"
-- Redirects to your member profile page showing your offers
-
-## Key UI Components Used
-- **Quasar Framework**: The app uses Quasar UI components (QForm, QInput, QSelect, etc.)
-- **Validation**: Form validates all required fields before submission
-- **Responsive Layout**: Form centered and responsive (mobile to desktop)
-- **Icons**: Visual indicators (lightbulb for title, notes for description)
+- Shows a confirmation notification: "Your Offer has been published"
+- Redirects to your user profile page showing your offers
 
 ***
 
