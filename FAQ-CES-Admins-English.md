@@ -6,7 +6,7 @@ FAQ for the CES flavor for community Admins in English
 
 [What does setting the Initial Credit Limit to 0 mean?](#what-does-setting-the-initial-credit-limit-to-0-mean).
 
-[When I change a group setting (e.g. Initial Credit Limit), does it apply to existing members?]()
+[When I change a group setting (e.g. Initial Credit Limit), does it apply to existing members?](#when-i-change-a-group-setting-eg-initial-credit-limit-does-it-apply-to-existing-members).
 
 [How to add a new user](#How-to-add-a-new-user).
 
@@ -59,6 +59,7 @@ Based on my analysis of the Komunitin codebase (specifically the CES flavor), I 
 ---
 
 # When I change a group setting (e.g. Initial Credit Limit), does it apply to existing members?
+(this procedure is not yet confirmed)
 
 **It depends on the specific setting.** Some group settings apply only to **new members**, while others apply **to all members** immediately.
 
