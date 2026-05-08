@@ -1,6 +1,6 @@
 FAQ for the CES flavor for community Admins in English
 
-
+[What Emails to Expect When Your Group Application is Approved](#what-emails-to-expect-when-your-group-application-is-approved).
 
 [How to add a new user](#How-to-add-a-new-user).
 
