@@ -10,7 +10,7 @@ FAQ for the CES flavor for community Admins in English
 
 (this procedure is not yet confirmed)
 
-After a **superadmin** approves your group application in the system, you will automatically receive a **Group Activation Email** at the email address associated with your admin account.This is the official notification that your community is ready to go live. The subject of the email is "Your community [GroupName] has been activated!"
+After a **superadmin** approves your group application in the system, you will automatically receive a **Group Activation Email** at the email address associated with your admin account. This is the official notification that your community is ready to go live. The subject of the email is "Your community [GroupName] has been activated!"
 
 # How to add a new user
 
