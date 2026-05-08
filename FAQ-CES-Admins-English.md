@@ -54,9 +54,6 @@ Changing this setting does not affect existing accounts that already have credit
 In the CES (Community Exchange System) terminology, this is about **community standing**. An initial credit limit of 0 means new members start with zero standing—they must prove their participation value first through receiving before they can give using credit. This is actually a conservative, trust-building approach in some community models.
 
 ***
-Based on my analysis of the Komunitin codebase (specifically the CES flavor), I can now provide a definitive answer. Here's the information formatted as a GitHub wiki page:
-
----
 
 # When I change a group setting (e.g. Initial Credit Limit), does it apply to existing members?
 (this procedure is not yet confirmed)
