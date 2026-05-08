@@ -36,6 +36,22 @@ After a **superadmin** approves your group application in the system, you will a
 
 ***
 
+#What does setting the Initial Credit Limit to 0 mean?
+(this procedure is not yet confirmed)
+
+**Setting the Initial Credit Limit to 0 means that new accounts will have no credit facility** — they cannot go into negative balance.
+
+The **credit limit** represents the *maximum negative balance* an account can reach. It's the amount an account owner can borrow through receiving services before they must provide equivalent services in return. 
+
+Communities that want to prevent debt and ensure members earn before spending can set this to 0.
+
+Changing this setting does not affect existing accounts that already have credit limits assigned.
+
+In the CES (Community Exchange System) terminology, this is about **community standing**. An initial credit limit of 0 means new members start with zero standing—they must prove their participation value first through receiving before they can give using credit. This is actually a conservative, trust-building approach in some community models.
+
+
+***
+
 # How to add a new user
 
 (this procedure is confirmed by [@cesbg1](https://github.com/cesbg1))
