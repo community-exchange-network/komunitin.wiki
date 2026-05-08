@@ -2,6 +2,8 @@ FAQ for the CES flavor for community Admins in English
 
 [What Emails to Expect When Your Group Application is Approved](#what-emails-to-expect-when-your-group-application-is-approved).
 
+[What are the first settings I should configure when my group is created?](#what-are-the-first-settings-i-should-configure-when-my-group-is-created).
+
 [How to add a new user](#How-to-add-a-new-user).
 
 [How to Enable Inter-Trading Between Exchanges](#how-to-enable-inter-trading-between-exchanges).
@@ -15,6 +17,7 @@ After a **superadmin** approves your group application in the system, you will a
 
 ***
 # What are the first settings I should configure when my group is created?
+(this procedure is not yet confirmed)
 
 - **Set up your currency**: Define currency code, name, symbol, and decimal places
 - **Configure currency settings**: 
