@@ -6,6 +6,8 @@ FAQ for the CES flavor for community Admins in English
 
 [What does setting the Initial Credit Limit to 0 mean?](#what-does-setting-the-initial-credit-limit-to-0-mean).
 
+[When I change a group setting (e.g. Initial Credit Limit), does it apply to existing members?]()
+
 [How to add a new user](#How-to-add-a-new-user).
 
 [How to Enable Inter-Trading Between Exchanges](#how-to-enable-inter-trading-between-exchanges).
@@ -51,6 +53,43 @@ Changing this setting does not affect existing accounts that already have credit
 
 In the CES (Community Exchange System) terminology, this is about **community standing**. An initial credit limit of 0 means new members start with zero standing—they must prove their participation value first through receiving before they can give using credit. This is actually a conservative, trust-building approach in some community models.
 
+***
+Based on my analysis of the Komunitin codebase (specifically the CES flavor), I can now provide a definitive answer. Here's the information formatted as a GitHub wiki page:
+
+---
+
+# When I change a group setting (e.g. Initial Credit Limit), does it apply to existing members?
+
+**It depends on the specific setting.** Some group settings apply only to **new members**, while others apply **to all members** immediately.
+
+## Settings That Do NOT Affect Existing Members
+
+The following "initial" settings only apply to accounts created **after** the change:
+
+| Setting | CES Label | Details |
+|---------|-----------|---------|
+| **Initial Maximum Commitment** | `initialCredit` | The maximum commitment that an account can have after signing up. **Changing this value will not affect existing accounts.** |
+| **Initial Maximum Accumulation** | `initialMaximumBalance` | The maximum accumulation that an account can have after signing up. **Changing this value will not affect existing accounts.** Leave to 0 for unlimited. |
+
+## Settings That Apply to All Members
+
+The following settings apply to **all existing and future members**:
+
+- **Allow external users to list community users**
+- **Enable community newsletter**
+- **Default newsletter frequency**
+- **Minimum offers/wants requirements** (for signup)
+- **Community terms and conditions**
+- **External trades settings** (Komunitin protocol, Credit Commons, etc.)
+- **Transfer methods and directions**
+
+### Key Takeaway
+
+✅ **Initial settings are "one-time"** — They only apply to accounts created after the change.  
+✅ **Feature settings are global** — They apply to the entire community immediately.  
+✅ **Account limits are individual** — Each user's commitment and accumulation limits are set separately and persist independently.
+
+---
 
 ***
 
