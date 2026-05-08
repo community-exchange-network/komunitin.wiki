@@ -89,8 +89,6 @@ The following settings apply to **all existing and future members**:
 
 ---
 
-***
-
 # How to add a new user
 
 (this procedure is confirmed by [@cesbg1](https://github.com/cesbg1))
