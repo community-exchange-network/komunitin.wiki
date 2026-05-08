@@ -4,6 +4,8 @@ FAQ for the CES flavor for community Admins in English
 
 [What are the first settings I should configure when my group is created?](#what-are-the-first-settings-i-should-configure-when-my-group-is-created).
 
+[What does setting the Initial Credit Limit to 0 mean?](#what-does-setting-the-initial-credit-limit-to-0-mean).
+
 [How to add a new user](#How-to-add-a-new-user).
 
 [How to Enable Inter-Trading Between Exchanges](#how-to-enable-inter-trading-between-exchanges).
