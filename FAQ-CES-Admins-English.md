@@ -36,7 +36,7 @@ After a **superadmin** approves your group application in the system, you will a
 
 ***
 
-#What does setting the Initial Credit Limit to 0 mean?
+# What does setting the Initial Credit Limit to 0 mean?
 (this procedure is not yet confirmed)
 
 **Setting the Initial Credit Limit to 0 means that new accounts will have no credit facility** — they cannot go into negative balance.
