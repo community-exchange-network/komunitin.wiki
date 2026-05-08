@@ -1,9 +1,16 @@
 FAQ for the CES flavor for community Admins in English
 
+
+
 [How to add a new user](#How-to-add-a-new-user).
 
 [How to Enable Inter-Trading Between Exchanges](#how-to-enable-inter-trading-between-exchanges).
 
+# What Emails to Expect When Your Group Application is Approved
+
+(this procedure is not yet confirmed)
+
+When your community group application is approved, you will receive a **Group Activation Email**. This is the official notification that your community is ready to go live. The subject of the email is "Your community [GroupName] has been activated!"
 
 # How to add a new user
 
