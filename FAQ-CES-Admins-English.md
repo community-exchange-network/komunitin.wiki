@@ -12,6 +12,27 @@ FAQ for the CES flavor for community Admins in English
 
 After a **superadmin** approves your group application in the system, you will automatically receive a **Group Activation Email** at the email address associated with your admin account. This is the official notification that your community is ready to go live. The subject of the email is "Your community [GroupName] has been activated!"
 
+
+***
+# What are the first settings I should configure when my group is created?
+
+- **Set up your currency**: Define currency code, name, symbol, and decimal places
+- **Configure currency settings**: 
+   - Set credit limits and maximum balances
+   - Enable/disable transfer methods (simple send, receive, QR codes, etc.)
+   - Configure account defaults
+- **Set up categories**: Define what types of offers and needs members can post
+- **Configure group settings**: 
+   - Set contact information
+   - Upload community logo/image
+   - Add group description and rules
+- **Invite administrators**: Add other people as administrators if needed
+- **Configure notifications**: Set up email frequency and preferences
+- **Onboard members**: Start inviting community members to join
+- **Enable marketplace features**: Publish initial offers/needs to demonstrate features
+
+***
+
 # How to add a new user
 
 (this procedure is confirmed by [@cesbg1](https://github.com/cesbg1))
