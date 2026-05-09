@@ -2,6 +2,7 @@ FAQ for CES flavor for end users in English
 
 
 [How to add a new user](#How-to-add-a-new-user).
+
   [Go to User Sign up](#my-anchor)
 
 [Creating an offer](#creating-an-offer)
