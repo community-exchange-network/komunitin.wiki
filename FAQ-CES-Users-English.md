@@ -3,7 +3,7 @@ FAQ for CES flavor for end users in English
 
 [How to add a new user](#How-to-add-a-new-user).
 
-  [Go to User Sign up](#my-anchor)
+  [<!-- This is a comment -->](#my-anchor)
 
 [Creating an offer](#creating-an-offer)
 
@@ -18,7 +18,7 @@ FAQ for CES flavor for end users in English
 
 In CES, users cannot be directly created by admins. Instead, **anyone can sign up to be a community user, but the administration must manually accept each application**. Here's the workflow:
 
-# <a id="my-anchor"></a> 
+# <a id="my-anchor"></a> <!-- This is example of custom anchor (may not be supported) -->
 ### Step 1: User Signup
 Users sign up as users themselves through the public signup interface. 
 - At https://app.ces.community/ select "FIND YOUR COMMUNITY"
