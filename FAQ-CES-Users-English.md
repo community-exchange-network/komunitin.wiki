@@ -3,7 +3,7 @@ FAQ for CES flavor for end users in English
 
 [How to add a new user](#How-to-add-a-new-user).
 
-  [<!-- This is a comment -->](#my-anchor)
+  [<!-- This is how to use custom anchor -->](#my-anchor)
 
 [Creating an offer](#creating-an-offer)
 
