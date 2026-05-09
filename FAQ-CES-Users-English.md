@@ -16,7 +16,7 @@ FAQ for CES flavor for end users in English
 
 In CES, users cannot be directly created by admins. Instead, **anyone can sign up to be a community user, but the administration must manually accept each application**. Here's the workflow:
 
-# <a id="my-anchor"></a> 
+# <a id="my-anchor"></a> some text which may change
 ### Step 1: User Signup
 Users sign up as users themselves through the public signup interface. 
 - At https://app.ces.community/ select "FIND YOUR COMMUNITY"
