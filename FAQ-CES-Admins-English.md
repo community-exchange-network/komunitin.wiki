@@ -24,6 +24,8 @@ FAQ for the CES flavor for community Admins in English
 
 [Who Sets the Conversion Rate Between Communities Using Different Currencies?](#who-sets-the-conversion-rate-between-communities-using-different-currencies)
 
+[Can Members from Different Groups Trade with Each Other?](#can-members-from-different-groups-trade-with-each-other)
+
 # What Emails to Expect When Your Group Application is Approved
 
 (this procedure is not yet confirmed)
@@ -729,10 +731,6 @@ This gives admins control over whether to trade with other communities, but once
 
 
 ***
-
-Based on my review of the Komunitin codebase and documentation, here's the answer formatted for your GitHub wiki:
-
----
 
 # Can Members from Different Groups Trade with Each Other?
 
