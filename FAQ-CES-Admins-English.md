@@ -16,6 +16,8 @@ FAQ for the CES flavor for community Admins in English
 
 [Is there Default Expiry Period for Wants and Offers and can admins change it?](#is-there-default-expiry-period-for-wants-and-offers-and-can-admins-change-it)
 
+[Can a Group Support Two Currencies at the Same Time?](#can-a-group-support-two-currencies-at-the-same-time)
+
 # What Emails to Expect When Your Group Application is Approved
 
 (this procedure is not yet confirmed)
@@ -395,7 +397,6 @@ For Offers:
 
 ## How It Works
 
-In Komunitin:
 
 - **One community = One currency**: Each exchange community is directly linked to a single currency
 - **Currency is set at group creation**: When you create a group, you also define its currency
@@ -421,8 +422,9 @@ If you need to support different exchange mechanisms (hour-based and price-based
 
 1. **Option 1**: Create separate communities, each with its own currency
 2. **Option 2**: Use a single currency with a flexible value system (e.g., set the exchange rate to handle different types of value)
-3. **Option 3**: Contact your Komunitin administrator about future multi-currency support possibilities
+3. **Option 3**: Contact your development team about future multi-currency support possibilities
 
 ## For Administrators
 
 Administrators can **edit the currency properties** (name, symbol, decimal places, exchange rate), but they cannot switch to a completely different currency or support multiple currencies per community.
+
