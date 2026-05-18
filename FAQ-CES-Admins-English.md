@@ -342,4 +342,38 @@ The app provides an icon picker to help you choose an appropriate icon for your 
 - This makes it easier for users to quickly identify categories when browsing offers and wants
 - The icon will be displayed next to the category name throughout the app
 
----
+
+***
+
+
+# Is there Default Expiry Period for Wants and Offers and can admins change it?
+
+## Default Expiry Periods
+
+**Yes, there are default expiry periods for both Wants (Needs) and Offers:**
+
+- **Wants (Needs)**: Default expiry period is **7 days** from creation
+- **Offers**: Members can set a custom expiry date when creating or editing an offer
+
+## Can You Change the Expiry Date?
+
+**Yes, you can customize the expiry date.** When creating or editing a Want or Offer, you can select a specific expiration date in the "Expiration Date" field.
+
+For Wants specifically:
+- The system automatically sets the expiry date to 7 days in the future when you create a new Want
+- You can modify this date before publishing if needed
+
+For Offers:
+- You can set any expiration date that suits your needs
+- Offers typically last longer than Wants
+
+## Important Notes
+
+- **Expired items are hidden**: Once the expiration date passes, your Want or Offer becomes hidden from the marketplace
+- **You can extend your listings**: If a Want or Offer is about to expire (within 7 days or 24 hours), you'll receive notifications reminding you to extend it or review it
+- **Extending posts**: You can extend the expiry date by editing the listing again
+
+## Can Admins Change Default Settings?
+
+**Currently, no.** Administrators cannot configure the default expiry periods in the group settings. The default 7-day expiry for Wants is built into the application and cannot be customized per group. However, members can still set custom expiration dates when creating or editing their individual listings.
+
