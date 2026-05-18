@@ -22,6 +22,8 @@ FAQ for the CES flavor for community Admins in English
 
 [If the Group Admin Changes the Currency Value, Does It Affect Trades Within the Group?](#if-the-group-admin-changes-the-currency-value-does-it-affect-trades-within-the-group)
 
+[Who Sets the Conversion Rate Between Communities Using Different Currencies?](#who-sets-the-conversion-rate-between-communities-using-different-currencies)
+
 # What Emails to Expect When Your Group Application is Approved
 
 (this procedure is not yet confirmed)
