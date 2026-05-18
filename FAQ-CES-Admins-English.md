@@ -18,6 +18,8 @@ FAQ for the CES flavor for community Admins in English
 
 [Can a Group Support Two Currencies at the Same Time?](#can-a-group-support-two-currencies-at-the-same-time)
 
+[How Do I Configure My Group/Exchange as a Time Bank vs. a Mutual Credit System?](#how-do-i-configure-my-groupexchange-as-a-time-bank-vs-a-mutual-credit-system)
+
 # What Emails to Expect When Your Group Application is Approved
 
 (this procedure is not yet confirmed)
