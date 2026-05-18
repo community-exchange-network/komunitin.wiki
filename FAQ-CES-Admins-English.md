@@ -629,4 +629,99 @@ The rate is expressed as a fraction (numerator/denominator). For example:
 - **External transfers**: Exchange rates will change ⚠️
 - **New members**: May see different starting credit limits ⚠️
 
+
+***
+
+# Who Sets the Conversion Rate Between Communities Using Different Currencies?
+
+(this procedure is not yet confirmed)
+
+## Short Answer
+
+**Administrators only.** Individual members cannot set the conversion rate between currencies. Each community's admin sets their currency's exchange rate against a global HOUR unit, and these rates are then used to automatically convert between communities.
+
+## How It Works
+
+### Step 1: Each Admin Sets Their Currency Value
+
+Each community administrator independently sets their currency's exchange rate as a fraction against the global **HOUR** unit (representing an average hour of labor).
+
+**Examples:**
+- **Time Bank Community**: Sets rate to `1/1` (1 hour = 1 HOUR)
+- **Price-Based Community**: Sets rate to `1/10` (1 credit = 0.1 HOUR)
+
+**Navigate to**: Admin Settings → Group Settings → Currency Value
+
+### Step 2: System Automatically Calculates Conversion
+
+Once both communities have their rates set, the system **automatically calculates** the exchange rate between them using a mathematical formula:
+
+**Exchange Formula:**
+```
+Amount in Community B = Amount in Community A × (Rate A numerator ÷ Rate A denominator) × (Rate B denominator ÷ Rate B numerator)
+```
+
+**Example Conversion:**
+- Community A (Hours): 1 hour = 1 HOUR (rate: 1/1)
+- Community B (Credits): 1 credit = 0.1 HOUR (rate: 1/10)
+- Therefore: 1 hour = 10 credits (automatic conversion)
+
+### Step 3: Members Execute Transfers
+
+Members can then transfer between communities at the automatically calculated rate. **Members cannot override or negotiate the rate** — it is fixed by the admin settings.
+
+## Who Controls What
+
+| Aspect | Hours Community Admin | Credits Community Admin | Individual Member |
+|--------|----------------------|------------------------|--------------------|
+| Set their currency's exchange rate | ✅ Yes | ✅ Yes | ❌ No |
+| Adjust the conversion between communities | ❌ No (automatic) | ❌ No (automatic) | ❌ No |
+| Accept/reject individual transfers | — | — | ✅ Yes (if enabled) |
+| Negotiate better rates for specific transfers | ❌ No | ❌ No | ❌ No |
+
+## Key Principles
+
+1. **Fixed Rates**: Conversion rates are fixed and automatic — no negotiation between individual members
+2. **Admin-Controlled**: Only community admins can influence rates by changing their currency value
+3. **Transparent**: Both communities' rates are public, so members can see what the conversion will be
+4. **Non-Negotiable**: Members cannot get a better or worse rate — everyone gets the same conversion
+
+## Example Scenario
+
+**Community A (Time Bank):**
+- Currency: HOUR
+- Rate: 1/1 (1 hour = 1 HOUR)
+
+**Community B (Mutual Credit):**
+- Currency: CREDIT
+- Rate: 1/5 (1 credit = 0.2 HOUR)
+
+**Conversion Rate (Automatic):**
+- 1 HOUR = 5 CREDITS
+- 10 HOURS = 50 CREDITS
+
+**Member Transfer:**
+- Alice (Time Bank) sends 10 hours
+- Bob (Mutual Credit) receives 50 credits
+- No negotiation possible — this is the fixed rate
+
+## What If Admins Disagree?
+
+If the two communities' admins disagree about the exchange rate:
+
+- **Community A** can decide not to trust Community B and disable external transfers
+- **Community B** can independently set their own rate based on their valuation
+- The system will calculate the conversion automatically based on the rates they set
+- Communities can establish **trustlines** to control limits and direction of trade
+
+This gives admins control over whether to trade with other communities, but once they agree to trade, the rate is automatically calculated — no renegotiation possible.
+
+## For More Information
+
+- See: **Currency Value Configuration** (how admins set rates)
+- See: **Trustlines and External Transfers** (how communities control trading relationships)
+
 ---
+
+**Summary**: Exchange rates between communities are **entirely controlled by community administrators**. Individual members have no say in conversion rates — they can only accept or reject transfers at the rate their admins have established.
+
