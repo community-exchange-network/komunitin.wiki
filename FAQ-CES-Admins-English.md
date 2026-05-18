@@ -727,3 +727,143 @@ This gives admins control over whether to trade with other communities, but once
 
 **Summary**: Exchange rates between communities are **entirely controlled by community administrators**. Individual members have no say in conversion rates — they can only accept or reject transfers at the rate their admins have established.
 
+
+***
+
+Based on my review of the Komunitin codebase and documentation, here's the answer formatted for your GitHub wiki:
+
+---
+
+# Can Members from Different Groups Trade with Each Other?
+
+(this procedure is not yet confirmed)
+
+## Short Answer
+
+**Yes, members from different groups can trade with each other** — but only if their group administrators have established a trust relationship. This is called an **external transfer** and it requires specific configuration and agreements between communities.
+
+## How It Works
+
+### 1. Admins Establish Trust (Trustlines)
+
+Before members can trade across groups, the administrators must set up a **trustline** between their communities.
+
+**What is a trustline?**
+- A formal agreement between two communities to allow trading
+- A limit on how much currency can be traded in each direction
+- A one-directional relationship (Community A trusting Community B doesn't automatically mean Community B trusts Community A)
+
+**Example:**
+- Time Bank Community admin trusts Price-Based Community up to 1,000 units
+- This means Time Bank members can trade with Price-Based members, but the relationship is one-way unless the Price-Based admin also establishes a trustline back
+
+### 2. Currency Rates Are Used for Conversion
+
+When trading across groups, the system uses each community's currency exchange rate (set by admins) to automatically convert amounts.
+
+**Example:**
+- Time Bank: 1 hour = 1 HOUR
+- Price Community: 1 credit = 0.1 HOUR
+- Alice (Time Bank) sends 10 hours → Bob (Price Community) receives 100 credits
+
+### 3. Members Execute Cross-Community Transfers
+
+Members can then send and receive payments across communities using:
+- **Account numbers** (entered manually)
+- **QR codes** (scanned from other members)
+- **Member names** (if the community has a public member list)
+
+## Configuration Requirements
+
+### For Each Community to Enable External Trading:
+
+**Admin Settings Checklist:**
+
+| Setting | Required? | What It Does |
+|---------|-----------|-------------|
+| **Enable external transfers** | ✅ Yes | Allows trading across communities at all |
+| **Allow external sending** | ✅ Yes | Members can send to other communities |
+| **Allow external receiving** | ✅ Yes | Members can receive from other communities |
+| **Accept external transfers automatically** | ❌ Optional | Auto-approve payments from other communities (or require manual approval) |
+| **Establish trustline with other community** | ✅ Yes | Set the trade limit with specific communities |
+| **Public member list** | ❌ Optional | Let members from other communities see and search your members (or use account code/QR instead) |
+
+### Trustline Limits
+
+Each trustline has a **directional limit** that represents the maximum trade imbalance allowed:
+
+- **If Community A trusts Community B by 1,000 units**, it means Community A is willing to hold up to 1,000 units of Community B's currency
+- **If the limit is reached**, trading stops in that direction until the balance is rebalanced
+
+## What Can Members Do?
+
+### ✅ Can Do:
+- Send payments to members in trusted communities
+- Request payments from members in trusted communities
+- See the automatic exchange rate applied
+- Use QR codes for easier cross-community transfers
+- Make transfers that route through intermediate communities (path transfers)
+
+### ❌ Cannot Do:
+- Trade with communities that don't have a trustline established
+- Negotiate custom exchange rates (they're set by admins)
+- See members from other communities (unless that community has a public member list)
+- Create their own currency or trustlines
+
+## Example Scenario
+
+### Setup
+- **Community A (Time Bank)**: 50 members, admin enabled external transfers, rate 1/1
+- **Community B (Mutual Credit)**: 30 members, admin enabled external transfers, rate 1/10
+- **Trustline**: Community A trusts Community B for 500 units
+
+### Transfer
+1. Alice (Community A) wants to send to Bob (Community B)
+2. Alice enters Bob's account number or scans his QR code
+3. Alice sends 50 hours from her account
+4. System converts: 50 hours × (1/1) ÷ (1/10) = **500 credits**
+5. Bob receives 500 credits in Community B
+6. Both communities' admins and members are notified
+
+## Advanced: Path Transfers
+
+If your community doesn't directly trust another community, the system can **route transfers through intermediate communities** (up to 4 hops).
+
+**Example:**
+- Community A ↔ Community B (trustline exists)
+- Community B ↔ Community C (trustline exists)
+- Community A members can now trade with Community C, even without a direct trustline
+
+The system automatically finds the best path and applies conversion rates at each step.
+
+## Privacy and Member Lists
+
+Members from other communities can contact you if:
+- ✅ Your community has a **public member list** (they can search for members)
+- ✅ They have your **account number** (no member list needed)
+- ✅ They have your **QR code** (no member list needed)
+
+Communities can choose to hide their member list from external users to reduce spam.
+
+## Stopping Trading
+
+Communities can disable external trading at any time by:
+- Disabling the "Enable external transfers" setting
+- Removing or modifying trustlines
+- Disabling specific transfer types (sending/receiving)
+
+## Common Questions
+
+**Q: Can a member belong to multiple communities?**
+A: Yes, but as a separate member profile in each community. Each profile has its own account and currency.
+
+**Q: What if a transfer fails?**
+A: Failed transfers are automatically reversed. Members can retry or contact the other community's admin.
+
+**Q: Are external transfers safe?**
+A: Yes — they use blockchain-verified transfers and each community controls its own limits and trust relationships.
+
+---
+
+**Summary**: Cross-community trading is enabled by admin agreements (trustlines), not individual member choices. Once configured, members can seamlessly trade using automatic currency conversion.
+
