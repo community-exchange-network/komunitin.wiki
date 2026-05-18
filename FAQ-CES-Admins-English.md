@@ -14,6 +14,8 @@ FAQ for the CES flavor for community Admins in English
 
 [Do I Need to Select an Icon When Creating a Category?](#do-i-need-to-select-an-icon-when-creating-a-category)
 
+[Is there Default Expiry Period for Wants and Offers and can admins change it?](#is-there-default-expiry-period-for-wants-and-offers-and-can-admins-change-it)
+
 # What Emails to Expect When Your Group Application is Approved
 
 (this procedure is not yet confirmed)
