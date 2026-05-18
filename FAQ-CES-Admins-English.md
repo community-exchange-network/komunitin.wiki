@@ -169,7 +169,7 @@ The user:
 
 ## Overview
 
-Komunitin enables trading between separate community currency exchanges through a mechanism called **trustlines**. This guide explains how to establish trustlines so your community can engage in inter-trading with other communities.
+CES enables trading between separate community currency exchanges through a mechanism called **trustlines**. This guide explains how to establish trustlines so your community can engage in inter-trading with other communities.
 
 ## Key Concepts
 
@@ -291,7 +291,7 @@ If you only want to trade with a few trusted partners:
 - This is normal—the system is secure by design
 
 ### **"Can't find other communities to trust"**
-- Contact the Komunitin/CES network administrators for a list of active communities
+- Contact the CES network administrators for a list of active communities
 - Reach out directly to communities you wish to trade with to propose a trading agreement
 - Consider starting with communities in your geographic region
 
@@ -322,7 +322,7 @@ After enabling inter-trading:
 4. **Monitor**: Track external trading volume and community feedback
 5. **Iterate**: Adjust settings based on real-world experience
 
-For more technical details, see the [Komunitin Documentation](https://docs.komunitin.org).
+For more technical details, see the [Documentation](https://docs.komunitin.org).
 
 
 ***
