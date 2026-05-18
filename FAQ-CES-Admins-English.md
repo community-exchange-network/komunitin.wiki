@@ -350,6 +350,8 @@ The app provides an icon picker to help you choose an appropriate icon for your 
 
 # Is there Default Expiry Period for Wants and Offers and can admins change it?
 
+(this procedure is not yet confirmed)
+
 ## Default Expiry Periods
 
 **Yes, there are default expiry periods for both Wants (Needs) and Offers:**
@@ -379,3 +381,48 @@ For Offers:
 
 **Currently, no.** Administrators cannot configure the default expiry periods in the group settings. The default 7-day expiry for Wants is built into the application and cannot be customized per group. However, members can still set custom expiration dates when creating or editing their individual listings.
 
+
+***
+
+
+# Can a Group Support Two Currencies at the Same Time?
+
+(this procedure is not yet confirmed)
+
+## Short Answer
+
+**No, a group/exchange community can only support one currency at a time.** Each community has a one-to-one relationship with exactly one currency.
+
+## How It Works
+
+In Komunitin:
+
+- **One community = One currency**: Each exchange community is directly linked to a single currency
+- **Currency is set at group creation**: When you create a group, you also define its currency
+- **Cannot be changed to a different currency**: The currency code cannot be changed after creation
+- **All members use the same currency**: Every member in a community uses that community's currency for all their transactions
+
+## Why One Currency Per Community?
+
+The architecture is designed this way because:
+- Members can only have **one account** in one currency per community
+- All offers, wants (needs), and transfers within a community use that single currency
+- If a person needs multiple accounts or currencies, they would need to join different communities
+
+## Example Scenarios
+
+- **Community A** uses hours (code: HOUR) as its currency
+- **Community B** uses a price-based currency (code: EUR) as its currency
+- A person cannot participate in Community A with both hours and price-based currencies simultaneously
+
+## What If You Want Multiple Currencies?
+
+If you need to support different exchange mechanisms (hour-based and price-based):
+
+1. **Option 1**: Create separate communities, each with its own currency
+2. **Option 2**: Use a single currency with a flexible value system (e.g., set the exchange rate to handle different types of value)
+3. **Option 3**: Contact your Komunitin administrator about future multi-currency support possibilities
+
+## For Administrators
+
+Administrators can **edit the currency properties** (name, symbol, decimal places, exchange rate), but they cannot switch to a completely different currency or support multiple currencies per community.
