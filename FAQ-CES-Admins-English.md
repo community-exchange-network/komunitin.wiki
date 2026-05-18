@@ -433,10 +433,6 @@ Administrators can **edit the currency properties** (name, symbol, decimal place
 
 ***
 
-Now let me search for more specific information about how the currency settings and configuration work in practice:Based on my review of the Komunitin codebase, here's the answer formatted for your GitHub wiki:
-
----
-
 # How Do I Configure My Group/Exchange as a Time Bank vs. a Mutual Credit System?
 
 (this procedure is not yet confirmed)
@@ -541,3 +537,94 @@ If you're unsure which model fits your community, consider:
 - **Time Bank**: Best for skill-sharing and service exchanges where equality is valued
 - **Mutual Credit**: Better for diverse goods/services with variable market values
 
+
+***
+
+# If the Group Admin Changes the Currency Value, Does It Affect Trades Within the Group?
+
+(this procedure is not yet confirmed)
+
+## Short Answer
+
+**No, changing the currency value does NOT affect trades (transfers) within your group.** Transfers within the same community use your local currency and are not affected by the exchange rate.
+
+However, the currency value DOES affect transfers with other communities (external transfers) and some group account defaults.
+
+## Understanding Currency Value
+
+The "Currency Value" setting defines your currency's exchange rate against the global HOUR unit (representing an average hour of labor). This rate is fixed but can be adjusted anytime by the group administrator if needed.
+
+## Impact Within Your Group: NO CHANGE
+
+### Internal Transfers (Same Community)
+- **Status**: ✅ NOT affected
+- All transfers between members in your community use your local currency directly
+- The amounts and balances remain exactly as they are
+- Existing transfer history is preserved
+- Only the exchange rate with the global HOUR reference unit is affected
+
+### Example
+If your group has:
+- Currency value: 1/1 (1 unit = 1 hour)
+- Member A has 50 units
+- Member A sends 10 units to Member B
+
+**After changing currency value to 1/2** (1 unit = 0.5 hours):
+- Member A still has 40 units (unchanged)
+- Member B still received 10 units (unchanged)
+- The exchange rate with other communities changes, but internal balances stay the same
+
+## What IS Affected: External Transfers
+
+The currency value change DOES affect:
+
+1. **Transfers with other communities** - The exchange rate used when members trade with people in other communities changes
+2. **External trading limits** - How much your community can trade with other communities
+3. **Exchange rates for cross-community payments** - When converting your currency to another community's currency
+
+## What IS Affected: New Account Defaults
+
+The currency value change also affects:
+
+1. **Initial credit limits for new members** - New members joining after the change may get different starting credit limits
+2. **External trading account settings** - How your community interacts with external currencies
+
+**Existing member accounts are NOT affected** - Members who already joined keep their current credit limits and balances.
+
+## Best Practices for Changing Currency Value
+
+Before you change the currency value, consider:
+
+✓ **Safe to change**: If you want to adjust the relationship between your currency and the global HOUR unit
+
+✗ **Risky situations**: 
+- Changing the rate frequently might confuse members
+- External communities may rely on your exchange rate for trading
+- Always communicate changes to your community in advance
+
+## How to Change Currency Value
+
+**Navigate to**: Admin Settings → Group Settings → Currency Value
+
+The rate is expressed as a fraction (numerator/denominator). For example:
+- `1/1` means 1 unit = 1 hour
+- `1/10` means 10 units = 1 hour
+- `2/1` means 1 unit = 2 hours
+
+## Example Scenarios
+
+| Scenario | Currency Value Change | Effect on Internal Trades | Effect on External Trades |
+|----------|----------------------|--------------------------|--------------------------|
+| Time bank wants to adjust HOUR value to reflect inflation | 1/1 → 2/1 | ✅ No change | ⚠️ Exchange rate changes |
+| Mutual credit system adjusts local currency value | 1/10 → 1/5 | ✅ No change | ⚠️ Exchange rate changes |
+| Testing rate configuration | Any change → Another | ✅ No change | ⚠️ All external exchanges affected |
+
+## Summary
+
+- **Internal transfers**: Completely unaffected ✅
+- **Member balances**: Remain exactly the same ✅
+- **Existing accounts**: No impact ✅
+- **External transfers**: Exchange rates will change ⚠️
+- **New members**: May see different starting credit limits ⚠️
+
+---
