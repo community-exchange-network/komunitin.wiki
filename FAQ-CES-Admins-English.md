@@ -428,3 +428,114 @@ If you need to support different exchange mechanisms (hour-based and price-based
 
 Administrators can **edit the currency properties** (name, symbol, decimal places, exchange rate), but they cannot switch to a completely different currency or support multiple currencies per community.
 
+
+***
+
+Now let me search for more specific information about how the currency settings and configuration work in practice:Based on my review of the Komunitin codebase, here's the answer formatted for your GitHub wiki:
+
+---
+
+# How Do I Configure My Group/Exchange as a Time Bank vs. a Mutual Credit System?
+
+(this procedure is not yet confirmed)
+
+## Understanding the Difference
+
+The distinction between a **time bank** and a **mutual credit system** is primarily determined by how you configure your currency's **exchange value and account limits**, not by separate "mode" settings.
+
+- **Time Bank**: Members exchange services based on time units (typically 1 hour = 1 unit). All work is valued equally.
+- **Mutual Credit System**: Members exchange goods and services with variable pricing based on supply and demand. Values can differ per service.
+
+## Key Configuration Settings
+
+### 1. **Currency Value (Exchange Rate)**
+
+The most important setting for distinguishing your system type is the **Currency Value**.
+
+**Navigate to**: Admin Settings → Group Settings
+
+**Setting**: "Currency Value"
+
+This value defines your currency's exchange rate against the global HOUR unit (representing an average hour of labor).
+
+**Examples:**
+- **Time Bank**: Set the rate to `1/1` (meaning 1 unit = 1 hour of work)
+- **Mutual Credit System**: Set the rate to something like `1/10` (meaning 1 unit = 0.1 hours) or adjust based on your local currency value
+
+### 2. **Initial Credit Limit**
+
+Controls how much members can "owe" the system when starting out.
+
+**Setting**: "Initial Credit" (in Account Defaults section)
+
+- **Time Bank**: Typically set to a moderate value (e.g., 12 hours) to allow members to participate even if new
+- **Mutual Credit System**: Can be adjusted based on your trust model and local currency
+
+### 3. **Maximum Balance**
+
+Optionally limits how much a member can accumulate.
+
+**Setting**: "Maximum Balance" (in Account Defaults section)
+
+- **Time Bank**: Often set to unlimited or a high value to allow members to build up credits
+- **Mutual Credit System**: Can be limited to prevent hoarding or to encourage circulation
+
+## Example Configurations
+
+### **Time Bank Setup**
+
+| Setting | Value | Rationale |
+|---------|-------|-----------|
+| Currency Code | HOUR | Standard time bank identifier |
+| Currency Name | Hour | Clear labeling |
+| Currency Symbol | ℏ or h | Time-related symbol |
+| Currency Value | 1/1 | 1 unit = 1 hour |
+| Initial Credit Limit | 12 HOUR | Members start with 12 hours of credit |
+| Maximum Balance | Unlimited | No cap on accumulation |
+
+### **Mutual Credit Setup**
+
+| Setting | Value | Rationale |
+|---------|-------|-----------|
+| Currency Code | COIN or custom | Non-time-based name |
+| Currency Name | Community Credits | Flexible pricing |
+| Currency Symbol | ¤ or custom | Non-time symbol |
+| Currency Value | 1/10 (or other) | Flexible exchange rate |
+| Initial Credit Limit | Variable | Based on trust model |
+| Maximum Balance | Optional limit | Can encourage circulation |
+
+## Payment Options (Both Systems)
+
+For both time banks and mutual credit systems, you can configure payment workflows in the **Account Defaults** section:
+
+- **Simple Send/Receive**: Basic peer-to-peer transfers
+- **QR Code Transfers**: Fast checkout experience
+- **NFC Tags**: Card-like payments
+- **Multiple/Batch Payments**: Bulk transfers (useful for markets or group orders)
+- **Payment Requests**: Can be auto-accepted or require confirmation
+
+## Additional Considerations
+
+### **For Time Banks:**
+- Ensure all services are valued at 1 hour per unit
+- Set automatic payment acceptance to encourage quick reciprocity
+- Use clear hour-based limits and descriptions
+
+### **For Mutual Credit Systems:**
+- Allow variable pricing (members set their own rates)
+- Be transparent about the exchange rate between local currency and the HOUR reference unit
+- Consider moderate credit limits based on trust levels
+
+## Changing Configuration Over Time
+
+All settings can be modified after creation by group administrators. However:
+- Changing the currency value affects future transfers and external trading
+- Existing member account balances are preserved
+- Changes apply to new settings for accounts created after the change
+
+## Need Help?
+
+If you're unsure which model fits your community, consider:
+- **Time Bank**: Best for skill-sharing and service exchanges where equality is valued
+- **Mutual Credit**: Better for diverse goods/services with variable market values
+
