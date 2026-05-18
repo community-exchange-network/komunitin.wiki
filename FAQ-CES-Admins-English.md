@@ -309,3 +309,35 @@ After enabling inter-trading:
 5. **Iterate**: Adjust settings based on real-world experience
 
 For more technical details, see the [Komunitin Documentation](https://docs.komunitin.org).
+
+
+***
+
+# Do I Need to Select an Icon When Creating a Category?
+
+(this procedure is not yet confirmed)
+
+**Yes, an icon is required.** You cannot create a category without selecting an icon.
+
+## How to Create a Category with an Icon
+
+When you create a new category, the dialog will show two fields:
+
+1. **Category Name** - Enter the name for your category
+2. **Category Icon** - Select an icon from the icon picker
+
+Both fields must be completed before you can save the category. The **Save** button will remain disabled (grayed out) until you've:
+- Entered a category name
+- Selected an icon
+
+## Icon Selection
+
+The app provides an icon picker to help you choose an appropriate icon for your category. Select an icon that best represents the type of items in that category (for example, a book icon for educational items, a tool icon for services, etc.).
+
+## Tips
+
+- Choose an icon that clearly represents your category's purpose
+- This makes it easier for users to quickly identify categories when browsing offers and wants
+- The icon will be displayed next to the category name throughout the app
+
+---
