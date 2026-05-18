@@ -183,9 +183,9 @@ A trustline is a trust relationship established between two different community 
 
 ### How External Transfers Work
 
-External transfers work through an exchange rate mechanism:
+External transfers work through a Conversion rate mechanism:
 
-1. Each community sets a fixed exchange rate for their currency against a global unit called **HOUR** (representing an average hour of labor)
+1. Each community sets a fixed Conversion rate for their currency against a global unit called **HOUR** (representing an average hour of labor)
 2. When a transfer crosses community boundaries, both currencies are automatically converted using their respective HOUR rates
 3. The **Stellar blockchain** handles the exchange, ensuring secure, transparent transactions
 4. Multiple hops are possible: If communities A and C don't directly trust each other but both trust B, transfers can flow A→B→C
@@ -218,7 +218,7 @@ Set up protective limits for your community's trading:
 
 These work together with individual trustline limits to manage risk.
 
-### Step 4: Establish Your Exchange Rate
+### Step 4: Establish Your Conversion Rate
 
 1. In the currency settings, locate the **exchange rate** or **HOUR value** field
 2. Enter your currency's rate as a ratio (e.g., 2/1 if your currency is worth 2 HOURs)
@@ -244,7 +244,7 @@ These work together with individual trustline limits to manage risk.
 
 - **Monitor balances**: Check the current balance with each trading partner regularly
 - **Rebalance if needed**: Coordinate with partner communities if balances get close to limits
-- **Update rates**: Adjust your HOUR exchange rate if market conditions warrant
+- **Update rates**: Adjust your HOUR Conversion rate if market conditions warrant
 - **Edit trustlines**: Modify limits or disable trustlines as your trading relationship evolves
 
 ---
@@ -281,7 +281,7 @@ If you only want to trade with a few trusted partners:
 - Check if your external transfer limits have been reached
 - Ensure the member account has "Allow external payments" enabled in their personal settings
 
-### **"Exchange rates seem unfair"**
+### **"Conversion rates seem unfair"**
 - Verify both communities have appropriate HOUR rates set
 - Compare the rates: if your currency's rate is too high, you'll owe too little for imports
 - Coordinate with the other community to adjust rates if needed
@@ -308,7 +308,7 @@ If you only want to trade with a few trusted partners:
 | **External credit limit** | Total amount others owe you | Based on currency settings |
 | **External maximum balance** | Total you can owe others | Based on currency settings |
 | **Trustline limit** | Max debt per trading partner | Set per trustline |
-| **Exchange rate (HOUR)** | Currency value vs. HOUR | Must be set |
+| **Conversion rate (HOUR)** | Currency value vs. HOUR | Must be set |
 
 ---
 
@@ -429,12 +429,12 @@ The architecture is designed this way because:
 If you need to support different exchange mechanisms (hour-based and price-based):
 
 1. **Option 1**: Create separate communities, each with its own currency
-2. **Option 2**: Use a single currency with a flexible value system (e.g., set the exchange rate to handle different types of value)
+2. **Option 2**: Use a single currency with a flexible value system (e.g., set the Conversion rate to handle different types of value)
 3. **Option 3**: Contact your development team about future multi-currency support possibilities
 
 ## For Administrators
 
-Administrators can **edit the currency properties** (name, symbol, decimal places, exchange rate), but they cannot switch to a completely different currency or support multiple currencies per community.
+Administrators can **edit the currency properties** (name, symbol, decimal places, Conversion rate), but they cannot switch to a completely different currency or support multiple currencies per community.
 
 
 ***
@@ -452,7 +452,7 @@ The distinction between a **time bank** and a **mutual credit system** is primar
 
 ## Key Configuration Settings
 
-### 1. **Currency Value (Exchange Rate)**
+### 1. **Currency Value (Conversion Rate)**
 
 The most important setting for distinguishing your system type is the **Currency Value**.
 
@@ -460,7 +460,7 @@ The most important setting for distinguishing your system type is the **Currency
 
 **Setting**: "Currency Value"
 
-This value defines your currency's exchange rate against the global HOUR unit (representing an average hour of labor).
+This value defines your currency's Conversion rate against the global HOUR unit (representing an average hour of labor).
 
 **Examples:**
 - **Time Bank**: Set the rate to `1/1` (meaning 1 unit = 1 hour of work)
@@ -504,7 +504,7 @@ Optionally limits how much a member can accumulate.
 | Currency Code | COIN or custom | Non-time-based name |
 | Currency Name | Community Credits | Flexible pricing |
 | Currency Symbol | ¤ or custom | Non-time symbol |
-| Currency Value | 1/10 (or other) | Flexible exchange rate |
+| Currency Value | 1/10 (or other) | Flexible Conversion rate |
 | Initial Credit Limit | Variable | Based on trust model |
 | Maximum Balance | Optional limit | Can encourage circulation |
 
@@ -527,7 +527,7 @@ For both time banks and mutual credit systems, you can configure payment workflo
 
 ### **For Mutual Credit Systems:**
 - Allow variable pricing (members set their own rates)
-- Be transparent about the exchange rate between local currency and the HOUR reference unit
+- Be transparent about the Conversion rate between local currency and the HOUR reference unit
 - Consider moderate credit limits based on trust levels
 
 ## Changing Configuration Over Time
@@ -552,13 +552,13 @@ If you're unsure which model fits your community, consider:
 
 ## Short Answer
 
-**No, changing the currency value does NOT affect trades (transfers) within your group.** Transfers within the same community use your local currency and are not affected by the exchange rate.
+**No, changing the currency value does NOT affect trades (transfers) within your group.** Transfers within the same community use your local currency and are not affected by the Conversion rate.
 
 However, the currency value DOES affect transfers with other communities (external transfers) and some group account defaults.
 
 ## Understanding Currency Value
 
-The "Currency Value" setting defines your currency's exchange rate against the global HOUR unit (representing an average hour of labor). This rate is fixed but can be adjusted anytime by the group administrator if needed.
+The "Currency Value" setting defines your currency's Conversion rate against the global HOUR unit (representing an average hour of labor). This rate is fixed but can be adjusted anytime by the group administrator if needed.
 
 ## Impact Within Your Group: NO CHANGE
 
@@ -567,7 +567,7 @@ The "Currency Value" setting defines your currency's exchange rate against the g
 - All transfers between members in your community use your local currency directly
 - The amounts and balances remain exactly as they are
 - Existing transfer history is preserved
-- Only the exchange rate with the global HOUR reference unit is affected
+- Only the Conversion rate with the global HOUR reference unit is affected
 
 ### Example
 If your group has:
@@ -578,15 +578,15 @@ If your group has:
 **After changing currency value to 1/2** (1 unit = 0.5 hours):
 - Member A still has 40 units (unchanged)
 - Member B still received 10 units (unchanged)
-- The exchange rate with other communities changes, but internal balances stay the same
+- The Conversion rate with other communities changes, but internal balances stay the same
 
 ## What IS Affected: External Transfers
 
 The currency value change DOES affect:
 
-1. **Transfers with other communities** - The exchange rate used when members trade with people in other communities changes
+1. **Transfers with other communities** - The Conversion rate used when members trade with people in other communities changes
 2. **External trading limits** - How much your community can trade with other communities
-3. **Exchange rates for cross-community payments** - When converting your currency to another community's currency
+3. **Conversion rates for cross-community payments** - When converting your currency to another community's currency
 
 ## What IS Affected: New Account Defaults
 
@@ -605,7 +605,7 @@ Before you change the currency value, consider:
 
 ✗ **Risky situations**: 
 - Changing the rate frequently might confuse members
-- External communities may rely on your exchange rate for trading
+- External communities may rely on your Conversion rate for trading
 - Always communicate changes to your community in advance
 
 ## How to Change Currency Value
@@ -621,8 +621,8 @@ The rate is expressed as a fraction (numerator/denominator). For example:
 
 | Scenario | Currency Value Change | Effect on Internal Trades | Effect on External Trades |
 |----------|----------------------|--------------------------|--------------------------|
-| Time bank wants to adjust HOUR value to reflect inflation | 1/1 → 2/1 | ✅ No change | ⚠️ Exchange rate changes |
-| Mutual credit system adjusts local currency value | 1/10 → 1/5 | ✅ No change | ⚠️ Exchange rate changes |
+| Time bank wants to adjust HOUR value to reflect inflation | 1/1 → 2/1 | ✅ No change | ⚠️ Conversion rate changes |
+| Mutual credit system adjusts local currency value | 1/10 → 1/5 | ✅ No change | ⚠️ Conversion rate changes |
 | Testing rate configuration | Any change → Another | ✅ No change | ⚠️ All external exchanges affected |
 
 ## Summary
@@ -630,7 +630,7 @@ The rate is expressed as a fraction (numerator/denominator). For example:
 - **Internal transfers**: Completely unaffected ✅
 - **Member balances**: Remain exactly the same ✅
 - **Existing accounts**: No impact ✅
-- **External transfers**: Exchange rates will change ⚠️
+- **External transfers**: Conversion rates will change ⚠️
 - **New members**: May see different starting credit limits ⚠️
 
 
@@ -642,13 +642,13 @@ The rate is expressed as a fraction (numerator/denominator). For example:
 
 ## Short Answer
 
-**Administrators only.** Individual members cannot set the conversion rate between currencies. Each community's admin sets their currency's exchange rate against a global HOUR unit, and these rates are then used to automatically convert between communities.
+**Administrators only.** Individual members cannot set the conversion rate between currencies. Each community's admin sets their currency's Conversion rate against a global HOUR unit, and these rates are then used to automatically convert between communities.
 
 ## How It Works
 
 ### Step 1: Each Admin Sets Their Currency Value
 
-Each community administrator independently sets their currency's exchange rate as a fraction against the global **HOUR** unit (representing an average hour of labor).
+Each community administrator independently sets their currency's Conversion rate as a fraction against the global **HOUR** unit (representing an average hour of labor).
 
 **Examples:**
 - **Time Bank Community**: Sets rate to `1/1` (1 hour = 1 HOUR)
@@ -658,7 +658,7 @@ Each community administrator independently sets their currency's exchange rate a
 
 ### Step 2: System Automatically Calculates Conversion
 
-Once both communities have their rates set, the system **automatically calculates** the exchange rate between them using a mathematical formula:
+Once both communities have their rates set, the system **automatically calculates** the Conversion rate between them using a mathematical formula:
 
 **Exchange Formula:**
 ```
@@ -678,7 +678,7 @@ Members can then transfer between communities at the automatically calculated ra
 
 | Aspect | Hours Community Admin | Credits Community Admin | Individual Member |
 |--------|----------------------|------------------------|--------------------|
-| Set their currency's exchange rate | ✅ Yes | ✅ Yes | ❌ No |
+| Set their currency's Conversion rate | ✅ Yes | ✅ Yes | ❌ No |
 | Adjust the conversion between communities | ❌ No (automatic) | ❌ No (automatic) | ❌ No |
 | Accept/reject individual transfers | — | — | ✅ Yes (if enabled) |
 | Negotiate better rates for specific transfers | ❌ No | ❌ No | ❌ No |
@@ -711,7 +711,7 @@ Members can then transfer between communities at the automatically calculated ra
 
 ## What If Admins Disagree?
 
-If the two communities' admins disagree about the exchange rate:
+If the two communities' admins disagree about the Conversion rate:
 
 - **Community A** can decide not to trust Community B and disable external transfers
 - **Community B** can independently set their own rate based on their valuation
@@ -727,7 +727,7 @@ This gives admins control over whether to trade with other communities, but once
 
 ---
 
-**Summary**: Exchange rates between communities are **entirely controlled by community administrators**. Individual members have no say in conversion rates — they can only accept or reject transfers at the rate their admins have established.
+**Summary**: Conversion rates between communities are **entirely controlled by community administrators**. Individual members have no say in conversion rates — they can only accept or reject transfers at the rate their admins have established.
 
 
 ***
@@ -757,7 +757,7 @@ Before members can trade across groups, the administrators must set up a **trust
 
 ### 2. Currency Rates Are Used for Conversion
 
-When trading across groups, the system uses each community's currency exchange rate (set by admins) to automatically convert amounts.
+When trading across groups, the system uses each community's currency Conversion rate (set by admins) to automatically convert amounts.
 
 **Example:**
 - Time Bank: 1 hour = 1 HOUR
@@ -798,13 +798,13 @@ Each trustline has a **directional limit** that represents the maximum trade imb
 ### ✅ Can Do:
 - Send payments to members in trusted communities
 - Request payments from members in trusted communities
-- See the automatic exchange rate applied
+- See the automatic Conversion rate applied
 - Use QR codes for easier cross-community transfers
 - Make transfers that route through intermediate communities (path transfers)
 
 ### ❌ Cannot Do:
 - Trade with communities that don't have a trustline established
-- Negotiate custom exchange rates (they're set by admins)
+- Negotiate custom Conversion rates (they're set by admins)
 - See members from other communities (unless that community has a public member list)
 - Create their own currency or trustlines
 
