@@ -12,6 +12,8 @@ FAQ for the CES flavor for community Admins in English
 
 [How to Enable Inter-Trading Between Exchanges](#how-to-enable-inter-trading-between-exchanges).
 
+[Do I Need to Select an Icon When Creating a Category?]()
+
 # What Emails to Expect When Your Group Application is Approved
 
 (this procedure is not yet confirmed)
